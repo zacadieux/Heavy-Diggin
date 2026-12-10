@@ -1,6 +1,6 @@
 {
- "build": 30403,
- "version": "3.4.3",
- "notes": "Fixes vehicles drawing with parts showing through each other (from 3.4.2's menu fix)",
- "linux": { "file": "heavy-diggin_3.4.3_amd64.deb", "sha256": "446676dbff60e0a3b5c82945f00cd49f7cbf522a91b8627943195d046dfe964f" }
+ "build": 30404,
+ "version": "3.4.4",
+ "notes": "Fixes vehicles drawing with faces missing or see-through near chain-link fences, and the menus vanishing",
+ "linux": { "file": "heavy-diggin_3.4.4_amd64.deb", "sha256": "a301412f81de38b17fbc4e96172ac0b4cbb76f96b1ba2457d5a17bb5269935d3" }
 }
