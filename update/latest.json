@@ -1,0 +1,6 @@
+{
+ "build": 30402,
+ "version": "3.4.2",
+ "notes": "Fixes the start screen and menus not showing on some graphics cards. 3.4.1 added culverts, precast bridge beams, plant yards, road repairs and this updater",
+ "linux": { "file": "heavy-diggin_3.4.2_amd64.deb", "sha256": "e6950f380dc61eb465b4e24cfd198809cecf91e606615513c671c7898a744e52" }
+}
