@@ -1,6 +1,6 @@
 {
- "build": 30404,
- "version": "3.4.4",
- "notes": "Fixes vehicles drawing with faces missing or see-through near chain-link fences, and the menus vanishing",
- "linux": { "file": "heavy-diggin_3.4.4_amd64.deb", "sha256": "a301412f81de38b17fbc4e96172ac0b4cbb76f96b1ba2457d5a17bb5269935d3" }
+ "build": 30405,
+ "version": "3.4.5",
+ "notes": "Better maps (hill shading, contours, minimap zoom, waypoints), more realistic land on new sites (meandering rivers in valleys, branching side valleys and streams, oxbow lakes, varied ponds), landslides and storm damage to repair, drainage gravel and French drains, bridge load ratings and guardrails, culvert end sections, worked quarries",
+ "linux": { "file": "heavy-diggin_3.4.5_amd64.deb", "sha256": "0c69302f6610b3b817590f58df0a382a1bd06feae93ed1e64e7b83b1184fa601" }
 }
