@@ -1,7 +1,7 @@
 {
- "build": 30406,
- "version": "3.4.6",
- "notes": "Faster site generation, much cheaper map drawing, messages shown over menus, and menu layout fixes",
- "linux": { "file": "heavy-diggin_3.4.6_amd64.deb", "sha256": "790d1e2624dd32cbaa58408672780a382eae1eb8a815f2d4c3597d96539c1ac9" },
- "windows": { "file": "HeavyDiggin-3.4.6-windows.zip", "sha256": "acc37d31560816f2812aa30518cec4e5437dae1b8c17056a9c6c72be9e332e38" }
+ "build": 30407,
+ "version": "3.4.7",
+ "notes": "Fixes squares of ground flickering to a paler shade beside digging or pushing with shadows on",
+ "linux": { "file": "heavy-diggin_3.4.7_amd64.deb", "sha256": "2ea8c17ac2a9c624622e0b8d78802ab3c710f4178a22f823a4d21a76f58d2556" },
+ "windows": { "file": "HeavyDiggin-3.4.7-windows.zip", "sha256": "a7f195d3dd0e7345ef533210c9f06dd0640ae5c89a5b19e28dc3ded1a9e025e3" }
 }
