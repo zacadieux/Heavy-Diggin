@@ -1,6 +1,7 @@
 {
- "build": 30405,
- "version": "3.4.5",
- "notes": "Better maps (hill shading, contours, minimap zoom, waypoints), more realistic land on new sites (meandering rivers in valleys, branching side valleys and streams, oxbow lakes, varied ponds), landslides and storm damage to repair, drainage gravel and French drains, bridge load ratings and guardrails, culvert end sections, worked quarries",
- "linux": { "file": "heavy-diggin_3.4.5_amd64.deb", "sha256": "0c69302f6610b3b817590f58df0a382a1bd06feae93ed1e64e7b83b1184fa601" }
+ "build": 30406,
+ "version": "3.4.6",
+ "notes": "Faster site generation, much cheaper map drawing, messages shown over menus, and menu layout fixes",
+ "linux": { "file": "heavy-diggin_3.4.6_amd64.deb", "sha256": "790d1e2624dd32cbaa58408672780a382eae1eb8a815f2d4c3597d96539c1ac9" },
+ "windows": { "file": "HeavyDiggin-3.4.6-windows.zip", "sha256": "acc37d31560816f2812aa30518cec4e5437dae1b8c17056a9c6c72be9e332e38" }
 }
