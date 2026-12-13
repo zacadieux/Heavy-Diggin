@@ -1,7 +1,6 @@
 {
- "build": 30407,
- "version": "3.4.7",
- "notes": "Fixes squares of ground flickering to a paler shade beside digging or pushing with shadows on",
- "linux": { "file": "heavy-diggin_3.4.7_amd64.deb", "sha256": "2ea8c17ac2a9c624622e0b8d78802ab3c710f4178a22f823a4d21a76f58d2556" },
- "windows": { "file": "HeavyDiggin-3.4.7-windows.zip", "sha256": "a7f195d3dd0e7345ef533210c9f06dd0640ae5c89a5b19e28dc3ded1a9e025e3" }
+ "build": 30408,
+ "version": "3.4.8",
+ "notes": "Mining: pickaxe assays the rock, ore glints in mine and cave walls, ore cars further into the mines, and a miner's kit at the shop (rock drill, 700 kg bag)",
+ "linux": { "file": "heavy-diggin_3.4.8_amd64.deb", "sha256": "f0335621f86c7c3ec47d7f8d94460dc43bf7f6cbe7d7bf629bbc8d5a1adf3af8" }
 }
