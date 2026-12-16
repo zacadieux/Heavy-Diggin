@@ -1,7 +1,7 @@
 {
- "build": 30409,
- "version": "3.4.9",
- "notes": "Ore underground in veins (most swings are waste rock now), rarer stones, dripping water; fixed floating crystals, rimstone and wall formations in caves, and track, cars and props hanging over dug floors in the mines",
- "linux": { "file": "heavy-diggin_3.4.9_amd64.deb", "sha256": "f196fb749106be9320cd6c9f3b2b96ab9caae78b421f966b537e7c957ff366d1" },
- "windows": { "file": "HeavyDiggin-3.4.9-windows.zip", "sha256": "75ea087624418664b05899294266bc65cf264ce1ab92d15631b60c29451bfcc9" }
+ "build": 30500,
+ "version": "3.5.0",
+ "notes": "Physics: trucks and semis steer about their back axle (the trailer follows cleanly), dozer blade load slows and stalls it by weight and cut, machines scrape along obstacles at an angle instead of stopping dead, ground pressure sets compaction and ruts, fresh fill settles over time",
+ "linux": { "file": "heavy-diggin_3.5.0_amd64.deb", "sha256": "1cd6b82e07a4afc835663488ff0370b1ad8196082e474dbae95bc230685dc690" },
+ "windows": { "file": "HeavyDiggin-3.5.0-windows.zip", "sha256": "8f51d2798a11ca9dc9a555d1b6e0a5d3fd9cebea28c3f2647cfcfe72fd67bb94" }
 }
