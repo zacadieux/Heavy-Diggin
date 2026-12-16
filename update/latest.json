@@ -1,7 +1,7 @@
 {
- "build": 30500,
- "version": "3.5.0",
- "notes": "Physics: trucks and semis steer about their back axle (the trailer follows cleanly), dozer blade load slows and stalls it by weight and cut, machines scrape along obstacles at an angle instead of stopping dead, ground pressure sets compaction and ruts, fresh fill settles over time",
- "linux": { "file": "heavy-diggin_3.5.0_amd64.deb", "sha256": "1cd6b82e07a4afc835663488ff0370b1ad8196082e474dbae95bc230685dc690" },
- "windows": { "file": "HeavyDiggin-3.5.0-windows.zip", "sha256": "8f51d2798a11ca9dc9a555d1b6e0a5d3fd9cebea28c3f2647cfcfe72fd67bb94" }
+ "build": 30501,
+ "version": "3.5.1",
+ "notes": "Engine sounds slower and deeper: engines heard at 70% of their speed, exhaust, roar and turbo pitched down",
+ "linux": { "file": "heavy-diggin_3.5.1_amd64.deb", "sha256": "385bb233309fb0d1950b5ef8ebab0c9dd66cc0b2ab3915625e2646c2dd48f9d0" },
+ "windows": { "file": "HeavyDiggin-3.5.1-windows.zip", "sha256": "22747724b232b6ef71b18f3664508676c791d3f4c3ca5333ba1d9f71547f394b" }
 }
