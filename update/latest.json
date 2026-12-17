@@ -1,7 +1,7 @@
 {
- "build": 30502,
- "version": "3.5.2",
- "notes": "Engines climb less as they rev, and every machine now has the dozer's deep six-cylinder voice",
- "linux": { "file": "heavy-diggin_3.5.2_amd64.deb", "sha256": "3a5ec5f55d0e0f48354f241e828e173cfda4d3e2bd395fa69e65bfdcc075a549" },
- "windows": { "file": "HeavyDiggin-3.5.2-windows.zip", "sha256": "9eaec5ae6cfa396f5c34c0f2cfd2c77d358cb59ba1f04aed446f9bc3cc4d4add" }
+ "build": 30503,
+ "version": "3.5.3",
+ "notes": "New engine sound from Engine Simulator loops; each machine's loudness set from the FHWA construction noise list",
+ "linux": { "file": "heavy-diggin_3.5.3_amd64.deb", "sha256": "9cd167df85b9b58f88d771fb83013c08a39284c35db285a85876292598bfaf51" },
+ "windows": { "file": "HeavyDiggin-3.5.3-windows.zip", "sha256": "743535f7891caea11b582204f974b7ea1469c28f9cc246eb25666ba5bf247a9e" }
 }
