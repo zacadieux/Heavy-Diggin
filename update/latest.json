@@ -1,7 +1,7 @@
 {
- "build": 30503,
- "version": "3.5.3",
- "notes": "New engine sound from Engine Simulator loops; each machine's loudness set from the FHWA construction noise list",
- "linux": { "file": "heavy-diggin_3.5.3_amd64.deb", "sha256": "9cd167df85b9b58f88d771fb83013c08a39284c35db285a85876292598bfaf51" },
- "windows": { "file": "HeavyDiggin-3.5.3-windows.zip", "sha256": "743535f7891caea11b582204f974b7ea1469c28f9cc246eb25666ba5bf247a9e" }
+ "build": 30504,
+ "version": "3.5.4",
+ "notes": "More realistic building destruction: walls and slabs break up, falling debris piles and knocks what it lands on, unsupported gables and roofs come down, damaged loaded pieces give way, heavier machines hit harder, collapse dust",
+ "linux": { "file": "heavy-diggin_3.5.4_amd64.deb", "sha256": "fab09a3f15387a309d4b49996a4276014056f4c3d0c256a4ce313b114409e7b0" },
+ "windows": { "file": "HeavyDiggin-3.5.4-windows.zip", "sha256": "ba554a34ac02b5d3549753a9e877d98deecd99d1c02098e59e9451d3db1b2220" }
 }
