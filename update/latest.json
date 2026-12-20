@@ -1,7 +1,7 @@
 {
- "build": 30505,
- "version": "3.5.5",
- "notes": "World layout: a paved highway through the site with the town on it, a bigger town with side and back streets, graded roads (county roads, tracks to every claim), the sawmill in the woods, the asphalt plant by the quarries, the batch plant by town, hamlets and farm fields out in the country. New sites only; saves keep their layout.",
- "linux": { "file": "heavy-diggin_3.5.5_amd64.deb", "sha256": "6bfe76ac89e83dba0c666c1a064343384484d573139554003468ce53219d364e" },
- "windows": { "file": "HeavyDiggin-3.5.5-windows.zip", "sha256": "eec82b908127ed531affeabfd565303fd0083d6fbc97e5348b6370668e5eaac2" }
+ "build": 30506,
+ "version": "3.5.6",
+ "notes": "Recovery jobs on the jobs board: right a client's rolled-over or broken-down vehicle with a crane and set it down at their yard, or bring a truck's lost load of pallets or logs to the client's truck. Fix: loading a save could lose the jobs board, ore sack, upgrades and more.",
+ "linux": { "file": "heavy-diggin_3.5.6_amd64.deb", "sha256": "de5e4e2cc0e91b4621abfadd5345a48d73c57b4707ce7ee32636bad4e81be038" },
+ "windows": { "file": "HeavyDiggin-3.5.6-windows.zip", "sha256": "a0c9da008a87fefda70ed11e058dffc59c8ab42a4cf0764405dacc2d97b764a3" }
 }
