@@ -1,7 +1,7 @@
 {
- "build": 30504,
- "version": "3.5.4",
- "notes": "More realistic building destruction: walls and slabs break up, falling debris piles and knocks what it lands on, unsupported gables and roofs come down, damaged loaded pieces give way, heavier machines hit harder, collapse dust",
- "linux": { "file": "heavy-diggin_3.5.4_amd64.deb", "sha256": "fab09a3f15387a309d4b49996a4276014056f4c3d0c256a4ce313b114409e7b0" },
- "windows": { "file": "HeavyDiggin-3.5.4-windows.zip", "sha256": "ba554a34ac02b5d3549753a9e877d98deecd99d1c02098e59e9451d3db1b2220" }
+ "build": 30505,
+ "version": "3.5.5",
+ "notes": "World layout: a paved highway through the site with the town on it, a bigger town with side and back streets, graded roads (county roads, tracks to every claim), the sawmill in the woods, the asphalt plant by the quarries, the batch plant by town, hamlets and farm fields out in the country. New sites only; saves keep their layout.",
+ "linux": { "file": "heavy-diggin_3.5.5_amd64.deb", "sha256": "6bfe76ac89e83dba0c666c1a064343384484d573139554003468ce53219d364e" },
+ "windows": { "file": "HeavyDiggin-3.5.5-windows.zip", "sha256": "eec82b908127ed531affeabfd565303fd0083d6fbc97e5348b6370668e5eaac2" }
 }
