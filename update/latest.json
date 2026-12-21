@@ -1,7 +1,7 @@
 {
- "build": 30508,
- "version": "3.5.8",
- "notes": "Performance: about a third faster loading and about 2.4 GB less memory on Large worlds (trees' models made as they come into view), cheaper sea drawing, the terrain's colours kept once",
- "linux": { "file": "heavy-diggin_3.5.8_amd64.deb", "sha256": "a77dc9019058da448b353b185e2e5dbc1225cce5ac1b202b696d3d38721fe95f" },
- "windows": { "file": "HeavyDiggin-3.5.8-windows.zip", "sha256": "188a8a28b73cf8d51bf04da2905be9d0a081167b488ec80eccb4f56145c918cb" }
+ "build": 30509,
+ "version": "3.5.9",
+ "notes": "Performance: batched drawing (machines, props and interface sent in a few hundred big draws instead of thousands of small ones; can be turned off in Graphics settings), 250 MB less terrain memory on Large worlds",
+ "linux": { "file": "heavy-diggin_3.5.9_amd64.deb", "sha256": "baa03aa0304e2c24cb9e31d3a701ae17c30ca0c36eab6d7509bb59bbc01cc116" },
+ "windows": { "file": "HeavyDiggin-3.5.9-windows.zip", "sha256": "3718954ddff584fd2eb86a8722c97c1f698755087bb63be3b4cb01456590fc19" }
 }
