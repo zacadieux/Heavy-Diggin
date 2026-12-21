@@ -1,7 +1,7 @@
 {
- "build": 30506,
- "version": "3.5.6",
- "notes": "Recovery jobs on the jobs board: right a client's rolled-over or broken-down vehicle with a crane and set it down at their yard, or bring a truck's lost load of pallets or logs to the client's truck. Fix: loading a save could lose the jobs board, ore sack, upgrades and more.",
- "linux": { "file": "heavy-diggin_3.5.6_amd64.deb", "sha256": "de5e4e2cc0e91b4621abfadd5345a48d73c57b4707ce7ee32636bad4e81be038" },
- "windows": { "file": "HeavyDiggin-3.5.6-windows.zip", "sha256": "a0c9da008a87fefda70ed11e058dffc59c8ab42a4cf0764405dacc2d97b764a3" }
+ "build": 30507,
+ "version": "3.5.7",
+ "notes": "Jobs board: two jobs at once, reputation and bigger jobs, county road repairs, better tracking, new recovery scenes; new jobs: trenches, ponds, demolition, driveways, timber, concrete slabs, road plowing, storm cleanup; contracts, night work and client conditions",
+ "linux": { "file": "heavy-diggin_3.5.7_amd64.deb", "sha256": "ad82995c75b53c1fc06e7bcb66e5a52e34f3373932138050266e2b2d4b1e17a5" },
+ "windows": { "file": "HeavyDiggin-3.5.7-windows.zip", "sha256": "cb1255452923a70720a09c8f478c1920c8a4b6747737ab03422f6d2f28c15b0a" }
 }
