@@ -1,7 +1,7 @@
 {
- "build": 30509,
- "version": "3.5.9",
- "notes": "Performance: batched drawing (machines, props and interface sent in a few hundred big draws instead of thousands of small ones; can be turned off in Graphics settings), 250 MB less terrain memory on Large worlds",
- "linux": { "file": "heavy-diggin_3.5.9_amd64.deb", "sha256": "baa03aa0304e2c24cb9e31d3a701ae17c30ca0c36eab6d7509bb59bbc01cc116" },
- "windows": { "file": "HeavyDiggin-3.5.9-windows.zip", "sha256": "3718954ddff584fd2eb86a8722c97c1f698755087bb63be3b4cb01456590fc19" }
+ "build": 30510,
+ "version": "3.5.10",
+ "notes": "Faster drawing: cached sun shadows, base fence, pallets and signs; batched drawing off by default; a Detailed frame-rate panel (Settings, Display) showing where each frame's time goes",
+ "linux": { "file": "heavy-diggin_3.5.10_amd64.deb", "sha256": "76857e4245b2eb5e41ddcd49d885a35fb632c99779274886ba285dc1ba31d684" },
+ "windows": { "file": "HeavyDiggin-3.5.10-windows.zip", "sha256": "03305ba9a3a1cb269c68b071b1a2e122d8735d681b6728dfcaf7f6ca61b89147" }
 }
