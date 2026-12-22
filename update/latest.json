@@ -1,7 +1,7 @@
 {
- "build": 30510,
- "version": "3.5.10",
- "notes": "Faster drawing: cached sun shadows, base fence, pallets and signs; batched drawing off by default; a Detailed frame-rate panel (Settings, Display) showing where each frame's time goes",
- "linux": { "file": "heavy-diggin_3.5.10_amd64.deb", "sha256": "76857e4245b2eb5e41ddcd49d885a35fb632c99779274886ba285dc1ba31d684" },
- "windows": { "file": "HeavyDiggin-3.5.10-windows.zip", "sha256": "03305ba9a3a1cb269c68b071b1a2e122d8735d681b6728dfcaf7f6ca61b89147" }
+ "build": 30511,
+ "version": "3.5.11",
+ "notes": "Faster drawing of machines and trees; the water simulation about a fifth cheaper; no erosion hitch four times a second",
+ "linux": { "file": "heavy-diggin_3.5.11_amd64.deb", "sha256": "f007ca356f7233ba9b9619c4ebc45e12fe157a2eb979a101db04763ad125df49" },
+ "windows": { "file": "HeavyDiggin-3.5.11-windows.zip", "sha256": "18d3de15415deb2bca7d9e83ced34e6ada398cea332e7b75ac316b246bdac519" }
 }
