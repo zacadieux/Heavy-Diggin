@@ -1,7 +1,7 @@
 {
- "build": 30512,
- "version": "3.5.12",
- "notes": "Adaptive VSync (no drop from 60 to 30 fps), a render scale setting and an anti-aliasing setting",
- "linux": { "file": "heavy-diggin_3.5.12_amd64.deb", "sha256": "4d1c6ef7b26fada067d6e45c0c7d17ad56f618b0ffd30197687b7343ea467302" },
- "windows": { "file": "HeavyDiggin-3.5.12-windows.zip", "sha256": "0150f4dd632d3b1b36ad35148a200191fe9ad7fc78c577c485ba97ccabb154a2" }
+ "build": 30513,
+ "version": "3.5.13",
+ "notes": "Controllers on Linux and Windows, a getting-started guide, a cleaner screen, brighter nights, the water worked in the background, and fixes",
+ "linux": { "file": "heavy-diggin_3.5.13_amd64.deb", "sha256": "00e2a8875ab118141c7e07ea780a3f7f8794140261f9b56ab581583533fb81cb" },
+ "windows": { "file": "HeavyDiggin-3.5.13-windows.zip", "sha256": "59da8dfd34fb954139c990dbaaed3b81c8b006d5eac237412cfc67dca7dc239f" }
 }
