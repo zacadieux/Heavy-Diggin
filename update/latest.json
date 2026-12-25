@@ -1,7 +1,7 @@
 {
- "build": 30513,
- "version": "3.5.13",
- "notes": "Controllers on Linux and Windows, a getting-started guide, a cleaner screen, brighter nights, the water worked in the background, and fixes",
- "linux": { "file": "heavy-diggin_3.5.13_amd64.deb", "sha256": "00e2a8875ab118141c7e07ea780a3f7f8794140261f9b56ab581583533fb81cb" },
- "windows": { "file": "HeavyDiggin-3.5.13-windows.zip", "sha256": "59da8dfd34fb954139c990dbaaed3b81c8b006d5eac237412cfc67dca7dc239f" }
+ "build": 30514,
+ "version": "3.5.14",
+ "notes": "Dynamic water: excavators scoop it, trucks carry it, waves and splashes",
+ "linux": { "file": "heavy-diggin_3.5.14_amd64.deb", "sha256": "d4f1ce05c3d1fea06127e4ab9c60ec7e3688563525377e39ad3a5d277787ed41" },
+ "windows": { "file": "HeavyDiggin-3.5.14-windows.zip", "sha256": "a939e5522d10fc6261843ccf5243af98836e6e6e97d6ef9fea40b829f282826a" }
 }
