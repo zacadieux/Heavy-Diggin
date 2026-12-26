@@ -1,7 +1,7 @@
 {
- "build": 30514,
- "version": "3.5.14",
- "notes": "Dynamic water: excavators scoop it, trucks carry it, waves and splashes",
- "linux": { "file": "heavy-diggin_3.5.14_amd64.deb", "sha256": "d4f1ce05c3d1fea06127e4ab9c60ec7e3688563525377e39ad3a5d277787ed41" },
- "windows": { "file": "HeavyDiggin-3.5.14-windows.zip", "sha256": "a939e5522d10fc6261843ccf5243af98836e6e6e97d6ef9fea40b829f282826a" }
+ "build": 30515,
+ "version": "3.5.15",
+ "notes": "Six new snowy worlds, a picture world picker, Frostbite Lake fixed, better snow, loaders and draglines scoop water",
+ "linux": { "file": "heavy-diggin_3.5.15_amd64.deb", "sha256": "d98aa79a181a1cabda5fea3d56de62e53d7f3c8dcc1200baa1131c512ea5a23f" },
+ "windows": { "file": "HeavyDiggin-3.5.15-windows.zip", "sha256": "69d7aa0e934b8a00f7ba0b7fd6ebdf414be0dd70ea6985d0357181d4a60b9aeb" }
 }
