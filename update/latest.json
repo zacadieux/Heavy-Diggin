@@ -1,7 +1,7 @@
 {
- "build": 30519,
- "version": "3.5.19",
- "notes": "Fixes hosting multiplayer, which crashed; new recorded sound effects; safer saves; fewer draws a frame",
- "linux": { "file": "heavy-diggin_3.5.19_amd64.deb", "sha256": "6b021c42ecc1e23fcd5083c0b291bc058920ddea1fdb98c4f7c87bdd705b9225" },
- "windows": { "file": "HeavyDiggin-3.5.19-windows.zip", "sha256": "9ecc18825158ce3e675b61aaa02b965e163792cfe89446616459cdfe3e809b31" }
+ "build": 30600,
+ "version": "3.6.0",
+ "notes": "Breachwater, a flooded valley with a burst dam to mend; gas pumps, sluice gates and other water works; heaped dirt ahead of blades; faster trees and cab view; better menus",
+ "linux": { "file": "heavy-diggin_3.6.0_amd64.deb", "sha256": "8439df85d8905c6de4819aaf88d1cbac426ebbd1f62fcf5f5dbb7f89dd5e9231" },
+ "windows": { "file": "HeavyDiggin-3.6.0-windows.zip", "sha256": "66343a2f41c71fd1abf5e6105d83016787897dd3e59aa8e88b7348a5f535dab9" }
 }
