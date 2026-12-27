@@ -1,7 +1,7 @@
 {
- "build": 30600,
- "version": "3.6.0",
- "notes": "Breachwater, a flooded valley with a burst dam to mend; gas pumps, sluice gates and other water works; heaped dirt ahead of blades; faster trees and cab view; better menus",
- "linux": { "file": "heavy-diggin_3.6.0_amd64.deb", "sha256": "8439df85d8905c6de4819aaf88d1cbac426ebbd1f62fcf5f5dbb7f89dd5e9231" },
- "windows": { "file": "HeavyDiggin-3.6.0-windows.zip", "sha256": "66343a2f41c71fd1abf5e6105d83016787897dd3e59aa8e88b7348a5f535dab9" }
+ "build": 30601,
+ "version": "3.6.1",
+ "notes": "The water pump is now its own portable item: press 7 on foot, set it down anywhere, walk each hose to where you want it",
+ "linux": { "file": "heavy-diggin_3.6.1_amd64.deb", "sha256": "38310bdf882098b9f4cd6253bbfd7d3338acec3c14cb13692dcc752e08cc204b" },
+ "windows": { "file": "HeavyDiggin-3.6.1-windows.zip", "sha256": "0d37eeae00d53da9732d6170dd2d38f899533967c67cac8cf96f001dcfe56a0c" }
 }
