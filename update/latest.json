@@ -1,7 +1,7 @@
 {
- "build": 30516,
- "version": "3.5.16",
- "notes": "Snow maps run faster: Frostbite Lake's endless landslide fixed, lighter snowfall and winter trees, and less redrawing of the ground on every map",
- "linux": { "file": "heavy-diggin_3.5.16_amd64.deb", "sha256": "1582095ff45abcde1c820ddbccd0c5ae7a532ed1fb4ee885d474b01096ebab8d" },
- "windows": { "file": "HeavyDiggin-3.5.16-windows.zip", "sha256": "b316c738c08c9a9498ce24b9f6126aa9a218f2774794e3131aade4940ee7b9af" }
+ "build": 30517,
+ "version": "3.5.17",
+ "notes": "Faster near mines, quarries, fences, the sawmill and the harbor, and when pushing trees over; more even frames",
+ "linux": { "file": "heavy-diggin_3.5.17_amd64.deb", "sha256": "eeea1910a7ba1ba31b06cc49f8461c849f8d873b061b5a30a26a12b0a46d6ce7" },
+ "windows": { "file": "HeavyDiggin-3.5.17-windows.zip", "sha256": "e5dea4107f21ad21651c0bd94703c3ec98be4b64a842bedfa055a8a5a0bc0a75" }
 }
