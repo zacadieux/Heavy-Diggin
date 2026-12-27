@@ -1,7 +1,7 @@
 {
- "build": 30517,
- "version": "3.5.17",
- "notes": "Faster near mines, quarries, fences, the sawmill and the harbor, and when pushing trees over; more even frames",
- "linux": { "file": "heavy-diggin_3.5.17_amd64.deb", "sha256": "eeea1910a7ba1ba31b06cc49f8461c849f8d873b061b5a30a26a12b0a46d6ce7" },
- "windows": { "file": "HeavyDiggin-3.5.17-windows.zip", "sha256": "e5dea4107f21ad21651c0bd94703c3ec98be4b64a842bedfa055a8a5a0bc0a75" }
+ "build": 30519,
+ "version": "3.5.19",
+ "notes": "Fixes hosting multiplayer, which crashed; new recorded sound effects; safer saves; fewer draws a frame",
+ "linux": { "file": "heavy-diggin_3.5.19_amd64.deb", "sha256": "6b021c42ecc1e23fcd5083c0b291bc058920ddea1fdb98c4f7c87bdd705b9225" },
+ "windows": { "file": "HeavyDiggin-3.5.19-windows.zip", "sha256": "9ecc18825158ce3e675b61aaa02b965e163792cfe89446616459cdfe3e809b31" }
 }
