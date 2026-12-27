@@ -1,7 +1,7 @@
 {
- "build": 30601,
- "version": "3.6.1",
- "notes": "The water pump is now its own portable item: press 7 on foot, set it down anywhere, walk each hose to where you want it",
- "linux": { "file": "heavy-diggin_3.6.1_amd64.deb", "sha256": "38310bdf882098b9f4cd6253bbfd7d3338acec3c14cb13692dcc752e08cc204b" },
- "windows": { "file": "HeavyDiggin-3.6.1-windows.zip", "sha256": "0d37eeae00d53da9732d6170dd2d38f899533967c67cac8cf96f001dcfe56a0c" }
+ "build": 30602,
+ "version": "3.6.2",
+ "notes": "An auger and a 4-finger grapple for the excavator. Multiplayer: hand tools for joined players, games on your network listed, talk with /, lost connections picked up again, faster joining, and a lot that joined players didn't see is now shared.",
+ "linux": { "file": "heavy-diggin_3.6.2_amd64.deb", "sha256": "b0a1b4a8198061ec35314b0c84446833a650aa728811c4ede95670ba9095bec7" },
+ "windows": { "file": "HeavyDiggin-3.6.2-windows.zip", "sha256": "44736928c45f25e635a86cbf5be6d170a35e7bf0dbc01a970f1185b67e762d93" }
 }
