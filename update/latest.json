@@ -1,7 +1,7 @@
 {
- "build": 30602,
- "version": "3.6.2",
- "notes": "An auger and a 4-finger grapple for the excavator. Multiplayer: hand tools for joined players, games on your network listed, talk with /, lost connections picked up again, faster joining, and a lot that joined players didn't see is now shared.",
- "linux": { "file": "heavy-diggin_3.6.2_amd64.deb", "sha256": "b0a1b4a8198061ec35314b0c84446833a650aa728811c4ede95670ba9095bec7" },
- "windows": { "file": "HeavyDiggin-3.6.2-windows.zip", "sha256": "44736928c45f25e635a86cbf5be6d170a35e7bf0dbc01a970f1185b67e762d93" }
+ "build": 30603,
+ "version": "3.6.3",
+ "notes": "New concrete forms: foundation walls, steps and round piers. Slabs inside foundations, forms on uneven ground, rebar, labels over forms. Masonry jobs on the jobs board: foundations, retaining walls, piers, walls, steps and old slabs to break out.",
+ "linux": { "file": "heavy-diggin_3.6.3_amd64.deb", "sha256": "86daa7dff15b63bca76cb128ae2c1139159d5594fe8b2a2138b44b7c93e22ead" },
+ "windows": { "file": "HeavyDiggin-3.6.3-windows.zip", "sha256": "23ff0ae72a39e1b7cd6c161a8139ccd2e51dbb7231e68e0d0e6b8298d48a8f3e" }
 }
