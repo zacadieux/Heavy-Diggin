@@ -1,7 +1,7 @@
 {
- "build": 30603,
- "version": "3.6.3",
- "notes": "New concrete forms: foundation walls, steps and round piers. Slabs inside foundations, forms on uneven ground, rebar, labels over forms. Masonry jobs on the jobs board: foundations, retaining walls, piers, walls, steps and old slabs to break out.",
- "linux": { "file": "heavy-diggin_3.6.3_amd64.deb", "sha256": "86daa7dff15b63bca76cb128ae2c1139159d5594fe8b2a2138b44b7c93e22ead" },
- "windows": { "file": "HeavyDiggin-3.6.3-windows.zip", "sha256": "23ff0ae72a39e1b7cd6c161a8139ccd2e51dbb7231e68e0d0e6b8298d48a8f3e" }
+ "build": 30604,
+ "version": "3.6.4",
+ "notes": "Hired drivers that haul between two points or follow you, new concrete and asphalt textures, and an ore hopper half as big again",
+ "linux": { "file": "heavy-diggin_3.6.4_amd64.deb", "sha256": "ef52fcdea00dd05dc4a77a0aa12a8944ce31797f12797d28d1d82875bee4cc43" },
+ "windows": { "file": "HeavyDiggin-3.6.4-windows.zip", "sha256": "b5e58ebed26bbb928fa9a667287cad40935c417247c7c56a32e30db3a17f951c" }
 }
