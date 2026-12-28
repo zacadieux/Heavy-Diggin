@@ -1,7 +1,7 @@
 {
- "build": 30606,
- "version": "3.6.6",
- "notes": "Hired drivers use the roads you make: graded paths, gravel, asphalt, concrete and levelled ground",
- "linux": { "file": "heavy-diggin_3.6.6_amd64.deb", "sha256": "3306b73c27ad08123a6223f0bcf8ca40aad0ac04d784cc391c3c5df0e3c359a4" },
- "windows": { "file": "HeavyDiggin-3.6.6-windows.zip", "sha256": "422d9344cd64fcd1d998dd85406173fc8c60a7673ecf217d59df7b87be15edd3" }
+ "build": 30700,
+ "version": "3.7.0",
+ "notes": "Customize rebuilt: build up a whole kind or one machine, new parts to buy, and what each does shown before you pay. Decals on every machine.",
+ "linux": { "file": "heavy-diggin_3.7.0_amd64.deb", "sha256": "12b50c898476e21034cfe9d027279005bd2bac526c3cf1b18ffe8f81a1991f22" },
+ "windows": { "file": "HeavyDiggin-3.7.0-windows.zip", "sha256": "124bb5b39f095df8298ac5d3a8a6df8c8214edace09b5a893ebd2c803a2dd58c" }
 }
