@@ -1,7 +1,7 @@
 {
- "build": 30604,
- "version": "3.6.4",
- "notes": "Hired drivers that haul between two points or follow you, new concrete and asphalt textures, and an ore hopper half as big again",
- "linux": { "file": "heavy-diggin_3.6.4_amd64.deb", "sha256": "ef52fcdea00dd05dc4a77a0aa12a8944ce31797f12797d28d1d82875bee4cc43" },
- "windows": { "file": "HeavyDiggin-3.6.4-windows.zip", "sha256": "b5e58ebed26bbb928fa9a667287cad40935c417247c7c56a32e30db3a17f951c" }
+ "build": 30605,
+ "version": "3.6.5",
+ "notes": "Hired drivers take the roads and trucks can share points; faster while logging, demolishing and in the simulation",
+ "linux": { "file": "heavy-diggin_3.6.5_amd64.deb", "sha256": "4e5db25500eb121b3f3ec28658a3687f0112e1c452a77b8c318dc50eea30989a" },
+ "windows": { "file": "HeavyDiggin-3.6.5-windows.zip", "sha256": "78991772d1d82f6e4e4e95eb211118eb6692b0a448bb6dac278d9766044bd047" }
 }
