@@ -1,7 +1,7 @@
 {
- "build": 30800,
- "version": "3.8.0",
- "notes": "Every world has its own crates to find: 29 special paints, eight new sets of tyres that suit different ground, stage 3 upgrades, rims, underglow, smoke and horns. Loading a save no longer puts mines and caves wrong.",
- "linux": { "file": "heavy-diggin_3.8.0_amd64.deb", "sha256": "edf2f419ebfffd0beddcf9909314d7b9369dcdcddae0d37f80a728e6872e6e2e" },
- "windows": { "file": "HeavyDiggin-3.8.0-windows.zip", "sha256": "5362e5aa86da0c5a4a6792a8c5e22afb4d2843a38ba0b6ed244ba4e744c96652" }
+ "build": 30900,
+ "version": "3.9.0",
+ "notes": "Caves and mines remade to look like Underkarst's: rounded, layered limestone, calcite veins, flowstone and cracked mud, ore veins in the walls, and round log timbers.",
+ "linux": { "file": "heavy-diggin_3.9.0_amd64.deb", "sha256": "f9328410556f5edec6aa7baf093f4319902adae5209b5db641d4077279c7c6fc" },
+ "windows": { "file": "HeavyDiggin-3.9.0-windows.zip", "sha256": "4fc6bc7d7cca3adc44866420e96b63a61c303766e3d7b5ae1eca021fb1ec5a06" }
 }
