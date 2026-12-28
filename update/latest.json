@@ -1,7 +1,7 @@
 {
- "build": 30605,
- "version": "3.6.5",
- "notes": "Hired drivers take the roads and trucks can share points; faster while logging, demolishing and in the simulation",
- "linux": { "file": "heavy-diggin_3.6.5_amd64.deb", "sha256": "4e5db25500eb121b3f3ec28658a3687f0112e1c452a77b8c318dc50eea30989a" },
- "windows": { "file": "HeavyDiggin-3.6.5-windows.zip", "sha256": "78991772d1d82f6e4e4e95eb211118eb6692b0a448bb6dac278d9766044bd047" }
+ "build": 30606,
+ "version": "3.6.6",
+ "notes": "Hired drivers use the roads you make: graded paths, gravel, asphalt, concrete and levelled ground",
+ "linux": { "file": "heavy-diggin_3.6.6_amd64.deb", "sha256": "3306b73c27ad08123a6223f0bcf8ca40aad0ac04d784cc391c3c5df0e3c359a4" },
+ "windows": { "file": "HeavyDiggin-3.6.6-windows.zip", "sha256": "422d9344cd64fcd1d998dd85406173fc8c60a7673ecf217d59df7b87be15edd3" }
 }
