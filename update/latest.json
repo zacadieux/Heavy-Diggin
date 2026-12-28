@@ -1,7 +1,7 @@
 {
- "build": 30700,
- "version": "3.7.0",
- "notes": "Customize rebuilt: build up a whole kind or one machine, new parts to buy, and what each does shown before you pay. Decals on every machine.",
- "linux": { "file": "heavy-diggin_3.7.0_amd64.deb", "sha256": "12b50c898476e21034cfe9d027279005bd2bac526c3cf1b18ffe8f81a1991f22" },
- "windows": { "file": "HeavyDiggin-3.7.0-windows.zip", "sha256": "124bb5b39f095df8298ac5d3a8a6df8c8214edace09b5a893ebd2c803a2dd58c" }
+ "build": 30800,
+ "version": "3.8.0",
+ "notes": "Every world has its own crates to find: 29 special paints, eight new sets of tyres that suit different ground, stage 3 upgrades, rims, underglow, smoke and horns. Loading a save no longer puts mines and caves wrong.",
+ "linux": { "file": "heavy-diggin_3.8.0_amd64.deb", "sha256": "edf2f419ebfffd0beddcf9909314d7b9369dcdcddae0d37f80a728e6872e6e2e" },
+ "windows": { "file": "HeavyDiggin-3.8.0-windows.zip", "sha256": "5362e5aa86da0c5a4a6792a8c5e22afb4d2843a38ba0b6ed244ba4e744c96652" }
 }
