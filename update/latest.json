@@ -1,7 +1,7 @@
 {
- "build": 30902,
- "version": "3.9.2",
- "notes": "The machines' maker is now CAD, with a new mark on every machine",
- "linux": { "file": "heavy-diggin_3.9.2_amd64.deb", "sha256": "d0760880a58b10d7ec32ed7b8e32f8e2f31127ae6397acdf4b789f9039917925" },
- "windows": { "file": "HeavyDiggin-3.9.2-windows.zip", "sha256": "2a71b98574ed933d9fe4bc7d1ad52ba1899177105c1501e397e606fda86e8513" }
+ "build": 30904,
+ "version": "3.9.4",
+ "notes": "Excavators lift themselves on the bucket, as real ones do: hold boom down by itself on ground that stops the bucket and the tracks' end comes up, up to about 20 degrees",
+ "linux": { "file": "heavy-diggin_3.9.4_amd64.deb", "sha256": "c860db8ef73fe4a12d97492f976494df5cecdd354a664a1345500049d48c84a5" },
+ "windows": { "file": "HeavyDiggin-3.9.4-windows.zip", "sha256": "df54d72250e0d007cd616bdc1889782747b478dd12f64e73c10ab97c3a048f89" }
 }
