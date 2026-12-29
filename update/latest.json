@@ -1,7 +1,7 @@
 {
- "build": 30907,
- "version": "3.9.7",
- "notes": "Machines now dig into mines and caves from above. A dozer's blade, a loader's bucket, a scraper and a dragline all take the soil off the ground over a gallery or a cave, as an excavator already did, and when what's left is too thin to stand",
- "linux": { "file": "heavy-diggin_3.9.7_amd64.deb", "sha256": "f3929edf8b61ee4595f3429f799778dc35177a714e905cda98730e86b3f9e748" },
- "windows": { "file": "HeavyDiggin-3.9.7-windows.zip", "sha256": "8d4b1460002bb3c5803d3786720080a3be283bdd2570bb20a9a9c8d9b8f5dcd3" }
+ "build": 30908,
+ "version": "3.9.8",
+ "notes": "Shadows no longer shake. The shadows of trees, buildings and the ground were kept from one moment and looked up from the sun's place at another, whenever a machine moved or sat idling near by, so they crept sideways and snapped back. Every ",
+ "linux": { "file": "heavy-diggin_3.9.8_amd64.deb", "sha256": "da1ca77890af9dd02c2c04d757556010281955af39319f494dcbc95fd8d08b16" },
+ "windows": { "file": "HeavyDiggin-3.9.8-windows.zip", "sha256": "5120a498fce956a3d770dbead95431850fa1895c45a56ad9c0c66ab6f90e9542" }
 }
