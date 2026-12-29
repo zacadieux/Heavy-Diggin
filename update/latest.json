@@ -1,7 +1,7 @@
 {
- "build": 30901,
- "version": "3.9.1",
- "notes": "Faster on a real graphics card, most of all in forests and on snowy maps, and far fewer jolts near caves and mines",
- "linux": { "file": "heavy-diggin_3.9.1_amd64.deb", "sha256": "ed2cca1ae5321f87405322a8cb7827a46d046dead7ae299dcdeee80590a1418b" },
- "windows": { "file": "HeavyDiggin-3.9.1-windows.zip", "sha256": "fac23589073d7d9af41bffe5b35799ae082ae6afea82696897c81e2dd5ce9f45" }
+ "build": 30902,
+ "version": "3.9.2",
+ "notes": "The machines' maker is now CAD, with a new mark on every machine",
+ "linux": { "file": "heavy-diggin_3.9.2_amd64.deb", "sha256": "d0760880a58b10d7ec32ed7b8e32f8e2f31127ae6397acdf4b789f9039917925" },
+ "windows": { "file": "HeavyDiggin-3.9.2-windows.zip", "sha256": "2a71b98574ed933d9fe4bc7d1ad52ba1899177105c1501e397e606fda86e8513" }
 }
