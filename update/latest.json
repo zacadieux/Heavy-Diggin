@@ -1,7 +1,7 @@
 {
- "build": 30906,
- "version": "3.9.6",
- "notes": "A hydraulic breaker (jackhammer) for excavators, fitted in place of the bucket at the garage terminal, under Attachment: set its point on rock and hold the left mouse button, and the rock under it breaks to rubble, a pit up to 0.6 m deep an",
- "linux": { "file": "heavy-diggin_3.9.6_amd64.deb", "sha256": "b905cffc6934572d93e3d45a57d9124605b9ac06ac34fea33c9c526421b9ee75" },
- "windows": { "file": "HeavyDiggin-3.9.6-windows.zip", "sha256": "cb2b5a351b3aa1508d2d1c285d0a1008d02b3900534abc849a955127dfd76e03" }
+ "build": 30907,
+ "version": "3.9.7",
+ "notes": "Machines now dig into mines and caves from above. A dozer's blade, a loader's bucket, a scraper and a dragline all take the soil off the ground over a gallery or a cave, as an excavator already did, and when what's left is too thin to stand",
+ "linux": { "file": "heavy-diggin_3.9.7_amd64.deb", "sha256": "f3929edf8b61ee4595f3429f799778dc35177a714e905cda98730e86b3f9e748" },
+ "windows": { "file": "HeavyDiggin-3.9.7-windows.zip", "sha256": "8d4b1460002bb3c5803d3786720080a3be283bdd2570bb20a9a9c8d9b8f5dcd3" }
 }
