@@ -1,7 +1,7 @@
 {
- "build": 30908,
- "version": "3.9.8",
- "notes": "Shadows no longer shake. The shadows of trees, buildings and the ground were kept from one moment and looked up from the sun's place at another, whenever a machine moved or sat idling near by, so they crept sideways and snapped back. Every ",
- "linux": { "file": "heavy-diggin_3.9.8_amd64.deb", "sha256": "da1ca77890af9dd02c2c04d757556010281955af39319f494dcbc95fd8d08b16" },
- "windows": { "file": "HeavyDiggin-3.9.8-windows.zip", "sha256": "5120a498fce956a3d770dbead95431850fa1895c45a56ad9c0c66ab6f90e9542" }
+ "build": 30909,
+ "version": "3.9.9",
+ "notes": "Shadow edges no longer shimmer as the day goes by. Seen on a real graphics card: every second or so the sun moved a step, and each step redrew every shadow's edge a little differently. The sun that shadows are cast from now moves in larger ",
+ "linux": { "file": "heavy-diggin_3.9.9_amd64.deb", "sha256": "b0ea998240e1b6d630e515fd6213c98af447d1f597957634bab915e5ff70b7f8" },
+ "windows": { "file": "HeavyDiggin-3.9.9-windows.zip", "sha256": "d93b6930a7bd901f72100d46f6dd422c6713818f48c69d4dd70ea377ec62fce3" }
 }
