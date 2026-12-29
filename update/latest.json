@@ -1,7 +1,7 @@
 {
- "build": 30904,
- "version": "3.9.4",
- "notes": "Excavators lift themselves on the bucket, as real ones do: hold boom down by itself on ground that stops the bucket and the tracks' end comes up, up to about 20 degrees",
- "linux": { "file": "heavy-diggin_3.9.4_amd64.deb", "sha256": "c860db8ef73fe4a12d97492f976494df5cecdd354a664a1345500049d48c84a5" },
- "windows": { "file": "HeavyDiggin-3.9.4-windows.zip", "sha256": "df54d72250e0d007cd616bdc1889782747b478dd12f64e73c10ab97c3a048f89" }
+ "build": 30905,
+ "version": "3.9.5",
+ "notes": "Steep hillsides no longer come down when a machine touches them: ground standing steeper than its soil can hold (from about 52 degrees in topsoil, 40 in sand) is a stone face from the start, on new sites and on untouched ground of saved one",
+ "linux": { "file": "heavy-diggin_3.9.5_amd64.deb", "sha256": "d713b0ab44facf65d11d97bf93a3836d76eb7155d81633c41618bcf5823e2f1a" },
+ "windows": { "file": "HeavyDiggin-3.9.5-windows.zip", "sha256": "bcde7343da70b9d78e3e3f50974a704d7e7e0e2738a45cfc278485a2c2199c41" }
 }
