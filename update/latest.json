@@ -1,7 +1,7 @@
 {
- "build": 30905,
- "version": "3.9.5",
- "notes": "Steep hillsides no longer come down when a machine touches them: ground standing steeper than its soil can hold (from about 52 degrees in topsoil, 40 in sand) is a stone face from the start, on new sites and on untouched ground of saved one",
- "linux": { "file": "heavy-diggin_3.9.5_amd64.deb", "sha256": "d713b0ab44facf65d11d97bf93a3836d76eb7155d81633c41618bcf5823e2f1a" },
- "windows": { "file": "HeavyDiggin-3.9.5-windows.zip", "sha256": "bcde7343da70b9d78e3e3f50974a704d7e7e0e2738a45cfc278485a2c2199c41" }
+ "build": 30906,
+ "version": "3.9.6",
+ "notes": "A hydraulic breaker (jackhammer) for excavators, fitted in place of the bucket at the garage terminal, under Attachment: set its point on rock and hold the left mouse button, and the rock under it breaks to rubble, a pit up to 0.6 m deep an",
+ "linux": { "file": "heavy-diggin_3.9.6_amd64.deb", "sha256": "b905cffc6934572d93e3d45a57d9124605b9ac06ac34fea33c9c526421b9ee75" },
+ "windows": { "file": "HeavyDiggin-3.9.6-windows.zip", "sha256": "cb2b5a351b3aa1508d2d1c285d0a1008d02b3900534abc849a955127dfd76e03" }
 }
