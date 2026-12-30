@@ -1,7 +1,7 @@
 {
- "build": 30911,
- "version": "3.9.11",
- "notes": "Every machine's cab now has its controls when you look in from outside: a dash, a steering wheel on its column that turns as the machine steers, or a pair of levers beside the seat on the machines steered by lever, and pedals. The cabs were",
- "linux": { "file": "heavy-diggin_3.9.11_amd64.deb", "sha256": "55c5566cf4236652f85d99cde6de122e3d6022108a4f27ef235223f4663200c3" },
- "windows": { "file": "HeavyDiggin-3.9.11-windows.zip", "sha256": "849205ff1247ef5b728d1a451c14e11d7cda7c0a563873d7416e062660f68641" }
+ "build": 30912,
+ "version": "3.9.12",
+ "notes": "The in-game menus are laid out again. Each one's head is a single line now (the menu's own name, large) instead of a tall masthead, and the foot is shorter. The garage terminal and the equipment shop show their machines in two columns at fu",
+ "linux": { "file": "heavy-diggin_3.9.12_amd64.deb", "sha256": "4369ddbc6184a24865157d705f6359d83d8837a5d494e91f1cae18355de06f72" },
+ "windows": { "file": "HeavyDiggin-3.9.12-windows.zip", "sha256": "3621b8ac2e0fcf7463153b9cfa7449641e272f8b90d6b1fef4027fc2b0c37571" }
 }
