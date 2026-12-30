@@ -1,7 +1,7 @@
 {
- "build": 30909,
- "version": "3.9.9",
- "notes": "Shadow edges no longer shimmer as the day goes by. Seen on a real graphics card: every second or so the sun moved a step, and each step redrew every shadow's edge a little differently. The sun that shadows are cast from now moves in larger ",
- "linux": { "file": "heavy-diggin_3.9.9_amd64.deb", "sha256": "b0ea998240e1b6d630e515fd6213c98af447d1f597957634bab915e5ff70b7f8" },
- "windows": { "file": "HeavyDiggin-3.9.9-windows.zip", "sha256": "d93b6930a7bd901f72100d46f6dd422c6713818f48c69d4dd70ea377ec62fce3" }
+ "build": 30910,
+ "version": "3.9.10",
+ "notes": "From the driver's seat the view no longer shakes when you steer, worst on the articulated machines (wheel loader, articulated truck, skidder, scraper, roller): the hinge between the two halves is now drawn where it is between steps, as the ",
+ "linux": { "file": "heavy-diggin_3.9.10_amd64.deb", "sha256": "f2d6df975c2d2b4409b11ee61da7638890c6f3a6b25327c39bb932f0fec48e3f" },
+ "windows": { "file": "HeavyDiggin-3.9.10-windows.zip", "sha256": "4161038c28a5d1cf46d8b6ecc7c2309c349ac68d00a32a6052f799ffc10f1b87" }
 }
