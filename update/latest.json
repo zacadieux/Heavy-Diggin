@@ -1,7 +1,7 @@
 {
- "build": 30912,
- "version": "3.9.12",
- "notes": "The in-game menus are laid out again. Each one's head is a single line now (the menu's own name, large) instead of a tall masthead, and the foot is shorter. The garage terminal and the equipment shop show their machines in two columns at fu",
- "linux": { "file": "heavy-diggin_3.9.12_amd64.deb", "sha256": "4369ddbc6184a24865157d705f6359d83d8837a5d494e91f1cae18355de06f72" },
- "windows": { "file": "HeavyDiggin-3.9.12-windows.zip", "sha256": "3621b8ac2e0fcf7463153b9cfa7449641e272f8b90d6b1fef4027fc2b0c37571" }
+ "build": 30913,
+ "version": "3.9.13",
+ "notes": "An excavator driven at a tree pushes it over again. Since 3.9.12 its bucket and arm stop at trees, and with the arm out in front that left the tree to the arm's own slow strain: half a minute for a 30 cm pine. Now the machine's whole shove ",
+ "linux": { "file": "heavy-diggin_3.9.13_amd64.deb", "sha256": "4ad8fb8f6acfa955ca5429ec6112728d55ef8a3756d17469cc5a8aa31c4bd2fd" },
+ "windows": { "file": "HeavyDiggin-3.9.13-windows.zip", "sha256": "992971fe6a560036446298b7cc165b46a8c7f0ebae29044b9f6e347e301829f4" }
 }
