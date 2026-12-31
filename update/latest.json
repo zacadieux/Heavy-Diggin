@@ -1,7 +1,7 @@
 {
- "build": 30913,
- "version": "3.9.13",
- "notes": "An excavator driven at a tree pushes it over again. Since 3.9.12 its bucket and arm stop at trees, and with the arm out in front that left the tree to the arm's own slow strain: half a minute for a 30 cm pine. Now the machine's whole shove ",
- "linux": { "file": "heavy-diggin_3.9.13_amd64.deb", "sha256": "4ad8fb8f6acfa955ca5429ec6112728d55ef8a3756d17469cc5a8aa31c4bd2fd" },
- "windows": { "file": "HeavyDiggin-3.9.13-windows.zip", "sha256": "992971fe6a560036446298b7cc165b46a8c7f0ebae29044b9f6e347e301829f4" }
+ "build": 30914,
+ "version": "3.9.14",
+ "notes": "Fixed: an excavator couldn't be driven up a trailer's ramps. Since 3.9.12 its arm stopped against the semi and the trailer, so it halted at the foot of the ramps. A semi and its trailer no longer stop the arm",
+ "linux": { "file": "heavy-diggin_3.9.14_amd64.deb", "sha256": "2f704b5983120f952290423c5c2a7ff6c6e6011258b7be5b2683aacafc941cea" },
+ "windows": { "file": "HeavyDiggin-3.9.14-windows.zip", "sha256": "c4b81ae8adef899717a4049bc642036bee6e77039412cf315ab4e108f2253029" }
 }
