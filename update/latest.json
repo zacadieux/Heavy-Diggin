@@ -1,7 +1,7 @@
 {
- "build": 30914,
- "version": "3.9.14",
- "notes": "Fixed: an excavator couldn't be driven up a trailer's ramps. Since 3.9.12 its arm stopped against the semi and the trailer, so it halted at the foot of the ramps. A semi and its trailer no longer stop the arm",
- "linux": { "file": "heavy-diggin_3.9.14_amd64.deb", "sha256": "2f704b5983120f952290423c5c2a7ff6c6e6011258b7be5b2683aacafc941cea" },
- "windows": { "file": "HeavyDiggin-3.9.14-windows.zip", "sha256": "c4b81ae8adef899717a4049bc642036bee6e77039412cf315ab4e108f2253029" }
+ "build": 30915,
+ "version": "3.9.15",
+ "notes": "A snow plow can be fitted to the compact track loader, the crawler loader and the haul truck as well as the wheel loader (garage terminal, Customize). The loaders carry it on their arms as before. The haul truck carries a 4.3 m blade on a f",
+ "linux": { "file": "heavy-diggin_3.9.15_amd64.deb", "sha256": "06027cc77fa979b3b3a4459b09c8c26dc6d4bd1cba1e78aecbbe283c0d39e6f2" },
+ "windows": { "file": "HeavyDiggin-3.9.15-windows.zip", "sha256": "11c210f30679170381746a5646bb76160ca312808dbdb09b7e59ead5a75b007e" }
 }
