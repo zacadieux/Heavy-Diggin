@@ -1,7 +1,7 @@
 {
- "build": 30920,
- "version": "3.9.20",
- "notes": "The town has its street furniture. Concrete sidewalks run both sides of the main street, broken for the equipment shop's lot, the gas station's forecourt and the side street; the storefronts have a paved apron with a bench and a litter bin",
- "linux": { "file": "heavy-diggin_3.9.20_amd64.deb", "sha256": "4c29c744e42c4d29b9a7b1af1ffb70f5592dc0b1ef6aa29b9d95db1c553fb07f" },
- "windows": { "file": "HeavyDiggin-3.9.20-windows.zip", "sha256": "abdfa5fa61bb022de6a42f289a5699396852dba212b5a90f3b661eb1e4a90bb6" }
+ "build": 30921,
+ "version": "3.9.21",
+ "notes": "More messages removed: too steep to climb, the plow dug in, a tree that takes a dozer, the base fence being down, a machine rolled onto its side, and the wading depth. (A machine on its side is still recovered by holding R, or lifted with a",
+ "linux": { "file": "heavy-diggin_3.9.21_amd64.deb", "sha256": "66056e3b9618d7fdf02c2017cafe0f499bb48cae8428c70f2e3794ba9771e476" },
+ "windows": { "file": "HeavyDiggin-3.9.21-windows.zip", "sha256": "624df577835f4271ad7c46cd1d969e947a4e76270c2ea398e306d1c2b1a153b7" }
 }
