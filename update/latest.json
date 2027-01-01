@@ -1,7 +1,7 @@
 {
- "build": 30919,
- "version": "3.9.19",
- "notes": "The messages for leaving the ground (\\\"Airborne ...\\\") and for hitting things are gone: a machine hitting another machine, a wall, a tree or a power pole, and \\\"Up against ...\\\" when held against one. The sounds and the knock are as before",
- "linux": { "file": "heavy-diggin_3.9.19_amd64.deb", "sha256": "b6f350eb68d12035d2a58e4becd0cdf48fea26b4d1798651723c951b0dcc97e8" },
- "windows": { "file": "HeavyDiggin-3.9.19-windows.zip", "sha256": "ae0efc364e2f243b964f77ff3f88f4ab34b5037e19746192b5d57ee72395c0aa" }
+ "build": 30920,
+ "version": "3.9.20",
+ "notes": "The town has its street furniture. Concrete sidewalks run both sides of the main street, broken for the equipment shop's lot, the gas station's forecourt and the side street; the storefronts have a paved apron with a bench and a litter bin",
+ "linux": { "file": "heavy-diggin_3.9.20_amd64.deb", "sha256": "4c29c744e42c4d29b9a7b1af1ffb70f5592dc0b1ef6aa29b9d95db1c553fb07f" },
+ "windows": { "file": "HeavyDiggin-3.9.20-windows.zip", "sha256": "abdfa5fa61bb022de6a42f289a5699396852dba212b5a90f3b661eb1e4a90bb6" }
 }
