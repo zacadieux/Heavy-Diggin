@@ -1,7 +1,7 @@
 {
- "build": 30917,
- "version": "3.9.17",
- "notes": "Excavator: the plow carried up no longer brakes the machine. It was treated as blading whatever stood just ahead of its edge, plow up or down, and could cut the machine to 15% of its speed over a crest, at the foot of a bank or on hummocky ",
- "linux": { "file": "heavy-diggin_3.9.17_amd64.deb", "sha256": "c7fbe55078d87e76bcd1e57d784e1f289135ef7f220597dea40be07a3cc4cb4d" },
- "windows": { "file": "HeavyDiggin-3.9.17-windows.zip", "sha256": "849b6882f4a96bac60cbd1cb1ab9bc30bad3b25ee886040a2947207a994b21ae" }
+ "build": 30918,
+ "version": "3.9.18",
+ "notes": "Fixed: a machine's body and cab were thrown wildly about on hitting a tree, a wall or another machine, 30 to 40 degrees over the undercarriage and back. The knock is now under half as hard, and the body can only rock as far as its mounts al",
+ "linux": { "file": "heavy-diggin_3.9.18_amd64.deb", "sha256": "093a27d26d474118370f9552d9804c0a02c670179ad484b48df1452eb6c42c0c" },
+ "windows": { "file": "HeavyDiggin-3.9.18-windows.zip", "sha256": "60707935561d2b046d5ff1509dcb5f6b141916b2daf96336c2719067ac0962d4" }
 }
