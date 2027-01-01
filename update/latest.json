@@ -1,7 +1,7 @@
 {
- "build": 30921,
- "version": "3.9.21",
- "notes": "More messages removed: too steep to climb, the plow dug in, a tree that takes a dozer, the base fence being down, a machine rolled onto its side, and the wading depth. (A machine on its side is still recovered by holding R, or lifted with a",
- "linux": { "file": "heavy-diggin_3.9.21_amd64.deb", "sha256": "66056e3b9618d7fdf02c2017cafe0f499bb48cae8428c70f2e3794ba9771e476" },
- "windows": { "file": "HeavyDiggin-3.9.21-windows.zip", "sha256": "624df577835f4271ad7c46cd1d969e947a4e76270c2ea398e306d1c2b1a153b7" }
+ "build": 30922,
+ "version": "3.9.22",
+ "notes": "A creek dammed now runs dry below the dam. Push a bank right across the channel, bank to bank and above the water, and the bed below it empties in a minute or two. Before, the water below a dam stayed where it was for good",
+ "linux": { "file": "heavy-diggin_3.9.22_amd64.deb", "sha256": "ccd2ef18219b4fa8ebade810682f0f269eb05d8bb07efd09ee02595c4b8e0aab" },
+ "windows": { "file": "HeavyDiggin-3.9.22-windows.zip", "sha256": "b60e3041d8f17ffadd22c976a3b4993b17633fd28a9a935451fd7c2d0ba5db18" }
 }
