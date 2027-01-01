@@ -1,7 +1,7 @@
 {
- "build": 30916,
- "version": "3.9.16",
- "notes": "In winter worlds machines stand in loose snow instead of riding on top of it: wheels and tracks go down through most of what's lying (60% of it, 30 cm at most). Snow packed by traffic, a road or a roller carries them as before, and so does ",
- "linux": { "file": "heavy-diggin_3.9.16_amd64.deb", "sha256": "c7888c66eab0b2773babc16e2afa0b653e73f232d9adabae761b8caa479000d5" },
- "windows": { "file": "HeavyDiggin-3.9.16-windows.zip", "sha256": "e8455e844051e494bcbaf265cfec981fbeacd0695c49e79f4d0f8d578e6818a9" }
+ "build": 30917,
+ "version": "3.9.17",
+ "notes": "Excavator: the plow carried up no longer brakes the machine. It was treated as blading whatever stood just ahead of its edge, plow up or down, and could cut the machine to 15% of its speed over a crest, at the foot of a bank or on hummocky ",
+ "linux": { "file": "heavy-diggin_3.9.17_amd64.deb", "sha256": "c7fbe55078d87e76bcd1e57d784e1f289135ef7f220597dea40be07a3cc4cb4d" },
+ "windows": { "file": "HeavyDiggin-3.9.17-windows.zip", "sha256": "849b6882f4a96bac60cbd1cb1ab9bc30bad3b25ee886040a2947207a994b21ae" }
 }
