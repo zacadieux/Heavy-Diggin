@@ -1,7 +1,7 @@
 {
- "build": 30918,
- "version": "3.9.18",
- "notes": "Fixed: a machine's body and cab were thrown wildly about on hitting a tree, a wall or another machine, 30 to 40 degrees over the undercarriage and back. The knock is now under half as hard, and the body can only rock as far as its mounts al",
- "linux": { "file": "heavy-diggin_3.9.18_amd64.deb", "sha256": "093a27d26d474118370f9552d9804c0a02c670179ad484b48df1452eb6c42c0c" },
- "windows": { "file": "HeavyDiggin-3.9.18-windows.zip", "sha256": "60707935561d2b046d5ff1509dcb5f6b141916b2daf96336c2719067ac0962d4" }
+ "build": 30919,
+ "version": "3.9.19",
+ "notes": "The messages for leaving the ground (\\\"Airborne ...\\\") and for hitting things are gone: a machine hitting another machine, a wall, a tree or a power pole, and \\\"Up against ...\\\" when held against one. The sounds and the knock are as before",
+ "linux": { "file": "heavy-diggin_3.9.19_amd64.deb", "sha256": "b6f350eb68d12035d2a58e4becd0cdf48fea26b4d1798651723c951b0dcc97e8" },
+ "windows": { "file": "HeavyDiggin-3.9.19-windows.zip", "sha256": "ae0efc364e2f243b964f77ff3f88f4ab34b5037e19746192b5d57ee72395c0aa" }
 }
