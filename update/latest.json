@@ -1,7 +1,7 @@
 {
- "build": 30923,
- "version": "3.9.23",
- "notes": "Framing now leads somewhere. A building that's dried in (every wall framed, the outside walls and the roof fully sheathed) is paid for as a shell, $32 a square foot of floor: a 20 x 16 ft building pays $10,250",
- "linux": { "file": "heavy-diggin_3.9.23_amd64.deb", "sha256": "6a663f1874423bf238927bc3f668a195b9e138cd7c5f51871952071bc5d50b72" },
- "windows": { "file": "HeavyDiggin-3.9.23-windows.zip", "sha256": "9b61034c761be65e1f37ee3f9106ffeda968a7453d5a5cf1cceaaab645e8fc59" }
+ "build": 30924,
+ "version": "3.9.24",
+ "notes": "The machines are sorted by type. The garage terminal and the Equipment Shop list them under eight headings: Excavating, Dozers & Loaders, Cranes, Off-road Hauling, Road Trucks, Roadwork, Forestry and Runabouts, in three columns. The menu is",
+ "linux": { "file": "heavy-diggin_3.9.24_amd64.deb", "sha256": "19c354d4e7784a6cad1511505dd80c28260b75e0dd8bbb1b19ef12bfd68012ba" },
+ "windows": { "file": "HeavyDiggin-3.9.24-windows.zip", "sha256": "efb129e709a669899a4a3575a175c0f384aede4945c15e21ec387dca6f10e3d5" }
 }
