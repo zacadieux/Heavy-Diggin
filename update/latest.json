@@ -1,7 +1,7 @@
 {
- "build": 30924,
- "version": "3.9.24",
- "notes": "The machines are sorted by type. The garage terminal and the Equipment Shop list them under eight headings: Excavating, Dozers & Loaders, Cranes, Off-road Hauling, Road Trucks, Roadwork, Forestry and Runabouts, in three columns. The menu is",
- "linux": { "file": "heavy-diggin_3.9.24_amd64.deb", "sha256": "19c354d4e7784a6cad1511505dd80c28260b75e0dd8bbb1b19ef12bfd68012ba" },
- "windows": { "file": "HeavyDiggin-3.9.24-windows.zip", "sha256": "efb129e709a669899a4a3575a175c0f384aede4945c15e21ec387dca6f10e3d5" }
+ "build": 30925,
+ "version": "3.9.25",
+ "notes": "Less of the ground changing shape as you come up to it, cliffs and mountain sides most of all. Far ground is drawn from fewer points, and which points went by distance alone, so a steep face jumped each time you crossed 55, 130, 260, 300 an",
+ "linux": { "file": "heavy-diggin_3.9.25_amd64.deb", "sha256": "9b2463b26c3c27fe530eb95955f6cfb7f05c63022186e83ae5c1f3977c2f9a52" },
+ "windows": { "file": "HeavyDiggin-3.9.25-windows.zip", "sha256": "90f13ccbf8914cdff19f56000d1bf8d834d6909920b323e2b4e6b8dae129665f" }
 }
