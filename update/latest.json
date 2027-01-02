@@ -1,7 +1,7 @@
 {
- "build": 30922,
- "version": "3.9.22",
- "notes": "A creek dammed now runs dry below the dam. Push a bank right across the channel, bank to bank and above the water, and the bed below it empties in a minute or two. Before, the water below a dam stayed where it was for good",
- "linux": { "file": "heavy-diggin_3.9.22_amd64.deb", "sha256": "ccd2ef18219b4fa8ebade810682f0f269eb05d8bb07efd09ee02595c4b8e0aab" },
- "windows": { "file": "HeavyDiggin-3.9.22-windows.zip", "sha256": "b60e3041d8f17ffadd22c976a3b4993b17633fd28a9a935451fd7c2d0ba5db18" }
+ "build": 30923,
+ "version": "3.9.23",
+ "notes": "Framing now leads somewhere. A building that's dried in (every wall framed, the outside walls and the roof fully sheathed) is paid for as a shell, $32 a square foot of floor: a 20 x 16 ft building pays $10,250",
+ "linux": { "file": "heavy-diggin_3.9.23_amd64.deb", "sha256": "6a663f1874423bf238927bc3f668a195b9e138cd7c5f51871952071bc5d50b72" },
+ "windows": { "file": "HeavyDiggin-3.9.23-windows.zip", "sha256": "9b61034c761be65e1f37ee3f9106ffeda968a7453d5a5cf1cceaaab645e8fc59" }
 }
